@@ -7,7 +7,7 @@
 
   /* ── Movimento reduzido: sistema + interruptor do rodapé (soma, nunca contraria) ── */
   const mq = matchMedia('(prefers-reduced-motion: reduce)');
-  const guardado = () => { try { return localStorage.getItem('racar-mov') === 'reduzido'; } catch { return false; } };
+  const guardado = () => { try { return localStorage.getItem('racar-mov-banido') === 'reduzido'; } catch { return false; } };
   const reduzido = () => mq.matches || guardado();
   const aplicaMov = () => {
     raiz.dataset.mov = reduzido() ? 'reduzido' : 'normal';
